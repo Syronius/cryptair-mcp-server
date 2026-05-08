@@ -1,0 +1,52 @@
+{
+  "name": "@cryptair/mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for Cryptair — cryptographic attestation for AI agents on Hedera Hashgraph. Lets agents prove agreements, certify documents, and verify counterparty claims with on-chain receipts.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "cryptair-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('dist/index.js', 0o755)\"",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "smoke": "node test-smoke.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cryptair",
+    "hedera",
+    "attestation",
+    "ai-agents",
+    "agent-tools",
+    "claude",
+    "anthropic"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "homepage": "https://www.cryptair.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Syronius/cryptair-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Syronius/cryptair-mcp-server/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
