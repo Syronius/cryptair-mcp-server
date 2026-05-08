@@ -1,6 +1,7 @@
 {
   "name": "@cryptair/mcp-server",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "io.github.Syronius/cryptair-mcp-server",
   "description": "MCP server for Cryptair — cryptographic attestation for AI agents on Hedera Hashgraph. Lets agents prove agreements, certify documents, and verify counterparty claims with on-chain receipts.",
   "type": "module",
   "main": "dist/index.js",
